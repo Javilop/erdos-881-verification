@@ -1,0 +1,31 @@
+{
+  "number": 881,
+  "repo": "max-otc/crx-erdos-881",
+  "path": "",
+  "commit": "41353a7b3b1e9faf39b1360da42099d8e0fd251d",
+  "entry": "PALOMAR-2026-12-03-000121",
+  "entry_digest": "32251d9da7d209d046bc4ef530eef1462309dcdd04651cc3b07a5a66bcc84924",
+  "lean_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "mathlib": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+  "theorems": [
+    "Erdos881.erdos_881_disproof",
+    "Erdos881.erdos_881_counterexample"
+  ],
+  "definitions": [],
+  "controls": 2,
+  "reports": [
+    "Erdos881.erdos_881_disproof",
+    "Erdos881.erdos_881_counterexample",
+    "Review881.exact_iff",
+    "Review881.minimal_iff",
+    "Review881.erdos_881",
+    "Review881.restore_zero",
+    "Review881.simultaneous",
+    "Review881.at_most_answer"
+  ],
+  "fc_commit": "5f2098d5aa4410777edbbc2d49b5b8671eec7835",
+  "catalogue": {
+    "FormalConjectures/ErdosProblems/881.lean": "b86949722896fb14f314c5914586c0fa402b32377b4c42b519adc623dcaf92a5",
+    "FormalConjecturesForMathlib/Combinatorics/Additive/Basis.lean": "58782d6f4f310a40e635957726e489a5bbf1664d40162f5f188843af8caf2ca3"
+  }
+}
